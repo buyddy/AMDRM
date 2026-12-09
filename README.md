@@ -70,3 +70,7 @@ Reports from other configurations are welcome.
 ## Credits
 
 The analysis builds on [WhateverGreen](https://github.com/acidanthera/WhateverGreen)'s DRM documentation and its `unfairgva` / Shiki work by vit9696 and contributors. No WhateverGreen code is included.
+
+## License
+
+[MIT](LICENSE)
